@@ -10,7 +10,7 @@ permalink: /en/
 # Privacy Policy
 
 Effective Date: 2026-03-02
-Last Updated: 2026-10-27
+Last Updated: 2026-11-27
 
 This Privacy Policy explains the approach of **Bilexis: İngilizce Öğren** application ("Application") regarding user privacy.
 
@@ -40,9 +40,10 @@ The Application collects the following data categories to provide its core funct
 - **Push Notification Token:** A Firebase Cloud Messaging token that allows us to send notifications to your device.
 - **Purchase History:** Subscription and purchase status, managed through our subscription provider (Adapty), used to unlock premium features and restore purchases across your devices.
 - **Device Information:** Secure tokens used for authentication and session management, and your time zone (used to calculate daily study limits and reminder times).
+- **Approximate Location:** The Application does not ask for location permission or read your device's GPS. However, the analytics and advertising services we use (Google Analytics, Google AdMob) may infer an approximate location (such as country or city) from your IP address.
 
 The Application **does not collect**:
-- Precise or coarse location data
+- Precise (GPS) location data
 - Financial information such as card numbers (payments are processed by Apple/Google and our subscription provider; we do not receive or store your card details)
 - Health/sensitive personal data
 - Contacts, photos/media, or files

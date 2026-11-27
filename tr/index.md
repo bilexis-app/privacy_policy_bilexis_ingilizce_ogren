@@ -10,7 +10,7 @@ permalink: /tr/
 # Gizlilik Politikası
 
 Yürürlük Tarihi: 2026-03-02
-Son Güncelleme: 2026-10-27
+Son Güncelleme: 2026-11-27
 
 Bu Gizlilik Politikası, **Bilexis: İngilizce Öğren** uygulamasının ("Uygulama") kullanıcı gizliliğine yaklaşımını açıklar.
 
@@ -40,9 +40,10 @@ Uygulama, temel işlevselliğini sağlamak için aşağıdaki veri kategorilerin
 - **Anlık Bildirim Belirteci:** Cihazınıza bildirim gönderebilmemizi sağlayan bir Firebase Cloud Messaging belirteci (token).
 - **Satın Alma Geçmişi:** Premium özellikleri açmak ve satın alımları cihazlarınız arasında geri yüklemek için abonelik sağlayıcımız (Adapty) aracılığıyla yönetilen abonelik ve satın alma durumu.
 - **Cihaz Bilgileri:** Kimlik doğrulama ve oturum yönetimi için kullanılan güvenli belirteçler (token) ve saat diliminiz (günlük çalışma sınırlarını ve hatırlatma saatlerini hesaplamak için).
+- **Yaklaşık Konum:** Uygulama konum izni istemez ve cihazınızın GPS'ine erişmez. Ancak kullandığımız analitik ve reklam hizmetleri (Google Analytics, Google AdMob) IP adresinizden ülke veya şehir düzeyinde yaklaşık bir konum çıkarabilir.
 
 Uygulama aşağıdakileri **toplamaz**:
-- Hassas veya yaklaşık konum verisi
+- Hassas (GPS) konum verisi
 - Kart numarası gibi finansal bilgiler (ödemeler Apple/Google ve abonelik sağlayıcımız tarafından işlenir; kart bilgilerinizi almayız veya saklamayız)
 - Sağlık/hassas kişisel veri
 - Kişiler, fotoğraflar/medya veya dosyalar
